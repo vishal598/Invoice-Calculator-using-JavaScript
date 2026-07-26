@@ -5,7 +5,7 @@ A browser‑based Bill Calculator that lets you add items to a cart using produc
 ---
 
 ## 🚀 Features
-- Add items by entering **product codes** (prebuilt + custom).
+- Add items by entering **product codes** (prebuilt + custom)(Click Enter after writing code).
 - Auto‑fill product name and price when a valid code is entered.
 - Cart stored in **localStorage** (persists after reload).
 - **GST (18%)** applied automatically.
